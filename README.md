@@ -133,5 +133,5 @@ Dataset is excluded due to licensing restrictions
 
 👩‍💻 Author
 
-Mahak Chawla
+Mohammad Shadab Khan
 AI / Computer Vision Project
