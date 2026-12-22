@@ -1,0 +1,44 @@
+[
+  {
+    "file": "demo_class0_Healthy_cow00904_0.npz",
+    "raw_label_1to5": 1,
+    "model_class_index_0to4": 0,
+    "true_label_name": "Healthy",
+    "cow_id": "00904"
+  },
+  {
+    "file": "demo_class0_Healthy_cow00749_1.npz",
+    "raw_label_1to5": 1,
+    "model_class_index_0to4": 0,
+    "true_label_name": "Healthy",
+    "cow_id": "00749"
+  },
+  {
+    "file": "demo_class0_Healthy_cow00904_2.npz",
+    "raw_label_1to5": 1,
+    "model_class_index_0to4": 0,
+    "true_label_name": "Healthy",
+    "cow_id": "00904"
+  },
+  {
+    "file": "demo_class2_ModerateLameness_cow00904_0.npz",
+    "raw_label_1to5": 3,
+    "model_class_index_0to4": 2,
+    "true_label_name": "Moderate Lameness",
+    "cow_id": "00904"
+  },
+  {
+    "file": "demo_class2_ModerateLameness_cow00904_1.npz",
+    "raw_label_1to5": 3,
+    "model_class_index_0to4": 2,
+    "true_label_name": "Moderate Lameness",
+    "cow_id": "00904"
+  },
+  {
+    "file": "demo_class2_ModerateLameness_cow00904_2.npz",
+    "raw_label_1to5": 3,
+    "model_class_index_0to4": 2,
+    "true_label_name": "Moderate Lameness",
+    "cow_id": "00904"
+  }
+]

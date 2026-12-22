@@ -1,0 +1,14 @@
+{
+  "column_order_in_npz_X": [
+    "acc_x",
+    "acc_y",
+    "acc_z",
+    "rot_x",
+    "rot_y",
+    "rot_z"
+  ],
+  "window_size": 256,
+  "stride": 128,
+  "downsample_step": 2,
+  "label_encoding": "1-indexed, 1-5 (subtract 1 before nn.CrossEntropyLoss)"
+}

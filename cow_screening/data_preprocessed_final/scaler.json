@@ -1,0 +1,29 @@
+{
+  "feature_set": "dynamic_only",
+  "feature_names": [
+    "acc_x",
+    "acc_y",
+    "acc_z",
+    "rot_x",
+    "rot_y",
+    "rot_z"
+  ],
+  "mean": [
+    0.0004927374972234605,
+    -0.004659395027247855,
+    -0.00115936380454082,
+    -0.00014988514820943744,
+    6.0214902526849144e-05,
+    0.00028366908130242064
+  ],
+  "std": [
+    0.1664244548733414,
+    0.16307544542343913,
+    0.10016413708866506,
+    0.15432073864500237,
+    0.21551034546618827,
+    0.26178899871450007
+  ],
+  "n_rows": 36250188,
+  "note": "Computed from TRAIN-cow raw rows only (streaming pass, before windowing). Apply as (x - mean) / std at load time; do NOT refit on val/test."
+}

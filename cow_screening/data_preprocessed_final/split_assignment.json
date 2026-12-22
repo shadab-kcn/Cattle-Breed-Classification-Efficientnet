@@ -1,0 +1,88 @@
+{
+  "seed": 42,
+  "train_frac": 0.7,
+  "val_frac": 0.15,
+  "test_frac": 0.15,
+  "per_file_cap": 60,
+  "per_cow_cap": 1500,
+  "min_cows_per_leg": 2,
+  "feature_set": "dynamic_only",
+  "train_cows": [
+    "00808",
+    "00850",
+    "00880",
+    "00904",
+    "00937",
+    "01032",
+    "01081",
+    "01113",
+    "01184",
+    "01212",
+    "01236",
+    "05057",
+    "05093",
+    "05138",
+    "05144",
+    "05148",
+    "05160",
+    "05223",
+    "05224",
+    "05225",
+    "05309",
+    "05317",
+    "05342",
+    "05347",
+    "05363",
+    "05371",
+    "05375"
+  ],
+  "val_cows": [
+    "01021",
+    "01246",
+    "05009",
+    "05140",
+    "05181",
+    "05358",
+    "05376"
+  ],
+  "test_cows": [
+    "00749",
+    "01063",
+    "01299",
+    "05156",
+    "05176",
+    "05242"
+  ],
+  "multi_label_cows": {
+    "00904": [
+      1,
+      3
+    ],
+    "05317": [
+      4,
+      5
+    ]
+  },
+  "backfill_reassignments": [],
+  "folder_file_level_mismatches": [],
+  "n_files_skipped_untagged": 0,
+  "excluded_leg_types": {
+    "frontleft": [
+      "05252"
+    ]
+  },
+  "leg_coverage_gaps": [
+    {
+      "leg": "frontright",
+      "missing_from_split": "val"
+    }
+  ],
+  "label_coverage_gaps": [],
+  "known_limitations": [
+    "Every session records exactly one leg (rear-right: 20 folders, rear-left: 19, front-right: 3, front-left: 1, in the originally audited dataset). No cross-limb comparison is possible from this data as collected.",
+    "Front-leg data covers only a handful of cows total; front-leg generalization is unverified regardless of split assignment -- check the per-split leg breakdown.",
+    "COLUMN_NAMES axis order (specifically acc_x/acc_z/acc_y) was independently confirmed against a real raw file's header on a subsequent run -- see the column-order printout for this run's own confirmation before trusting it blind.",
+    "Leg type(s) ['frontleft'] were excluded entirely -- fewer than min_cows_per_leg=2 cow(s) recorded them, so they could never appear in both train and a held-out split.",
+    "Leg type(s) cleared min_cows_per_leg but still have zero windows in a held-out split (leg type is not a stratification axis, only illness label is -- coverage above the cow-count threshold is possible but not guaranteed): [{'leg': 'frontright', 'missing_from_split': 'val'}]"
+  ]
+}
